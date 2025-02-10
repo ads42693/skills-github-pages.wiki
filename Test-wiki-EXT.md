@@ -1,1 +1,1 @@
-Welcome to the skills-github-pages wiki!
+Test wiki EXT
